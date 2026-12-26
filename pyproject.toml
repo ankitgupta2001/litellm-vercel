@@ -1,0 +1,19 @@
+[project]
+name = "litellm-vercel"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "ankitgupta2001", email = "ankitgupta97481@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "litellm[proxy]>=1.115.1",
+    "pyyaml>=6.0.5",
+]
+
+[project.scripts]
+litellm-vercel = "litellm_vercel:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
