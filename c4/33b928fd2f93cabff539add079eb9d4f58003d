@@ -1,0 +1,69 @@
+gateway/auth.py
+  s_77384a08eec32b::t_98e11ecea9cff8 1-144
+pyproject.toml
+  s_77384a08eec32b::t_deadf902e380ea 4-5,9,11,16-17,19-33
+tests/conftest.py
+  s_77384a08eec32b::t_a2c74df399f38c 1-30,54-61,67,72-90,93-107,114-151
+  s_77384a08eec32b::t_aa2e34a242cbac 31-53,62-66,68-71,91-92,108-113
+docs/architecture.md
+  s_77384a08eec32b::t_96ffaae898fded 1-43
+litellm_config.yaml
+  s_77384a08eec32b::t_aa2e34a242cbac 62-66
+  s_77384a08eec32b::t_ae34599c79acb2 3,5,9,11,26,28,53,57-58
+tests/test_gateway.py
+  s_77384a08eec32b::t_ae34599c79acb2 9
+  s_77384a08eec32b::t_e91c1af4be4808 1-8,10-27,29-48,70-129
+  s_77384a08eec32b::t_aa2e34a242cbac 28,49-69
+.gitignore
+  s_77384a08eec32b::t_15cf6933de65a4 1,6,9
+  s_77384a08eec32b::t_ae34599c79acb2 3-4,12-13
+  s_77384a08eec32b::t_c61e9a3069fab5 2
+  s_77384a08eec32b::t_89336559c78bbd 5
+gateway/config_loader.py
+  s_77384a08eec32b::t_94fc6636f6333c 52-53
+  s_77384a08eec32b::t_f00eef880efc13 3-41,57-62
+  s_77384a08eec32b::t_d0c3e62bdde239 1-2,42-51,54-56,63-66
+tests/test_config.py
+  s_77384a08eec32b::t_7ec10710482776 1-102
+.vercelignore
+  s_77384a08eec32b::t_94fc6636f6333c 6
+  s_77384a08eec32b::t_d06185ec48ffe1 1-5
+docs/administration.md
+  s_77384a08eec32b::t_6ccdebd96673d5 1-53
+docs/configuration.md
+  s_77384a08eec32b::t_35f6bb9745dc2e 1-69
+docs/usage.md
+  s_77384a08eec32b::t_4c1f509e9a7a3f 1-68
+docs/troubleshooting.md
+  s_77384a08eec32b::t_bc9137f4b2b469 1-20
+README.md
+  s_77384a08eec32b::t_42e497d72b5cfd 2-9,11,13-17,19,25,27-31,33
+  s_77384a08eec32b::t_12adb4eb71f6ba 10,12,18,20-24,26,32,34,36-42
+  s_77384a08eec32b::t_9829c7787c7cb9 35
+app.py
+  s_77384a08eec32b::t_6f7cb7ae83de46 1-2,5-6,10-12,14,17
+.env.example
+  s_77384a08eec32b::t_65af3e58d43d10 2-6,8,13-14,17-21
+docs/development.md
+  s_77384a08eec32b::t_08efd69897d577 1-36
+docs/deployment.md
+  s_77384a08eec32b::t_d3f1169e8d506e 1-56
+uv.lock
+  s_77384a08eec32b::t_3c4e47d623f27c 3-11,34,66,111,759,825-833,953,988,995,1010,1012,1016,1023,1062,1072,1074,1079-1083,1086,1091-1093,1512-1520,1523,1528,1530,1535,1537,1597,1741-1747,1750-1754,1756,1758,1835,2038
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c433b928fd2f93cabff539add079eb9d4f58003d",
+  "prompts": {},
+  "sessions": {
+    "s_77384a08eec32b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d93d4da2-7466-4e12-8355-44b240364d37",
+        "model": "auto-smart"
+      },
+      "human_author": "ankitgupta2001 <ankitgupta97481@gmail.com>"
+    }
+  }
+}
