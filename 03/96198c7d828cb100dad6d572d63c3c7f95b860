@@ -1,0 +1,22 @@
+.env.example
+  h_d9cadf71dfd212 3-4
+.python-version
+  h_d9cadf71dfd212 1
+pyproject.toml
+  h_d9cadf71dfd212 1-19
+src/litellm_vercel/__init__.py
+  h_d9cadf71dfd212 1-2
+uv.lock
+  h_d9cadf71dfd212 1-3989
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0396198c7d828cb100dad6d572d63c3c7f95b860",
+  "prompts": {},
+  "humans": {
+    "h_d9cadf71dfd212": {
+      "author": "ankitgupta2001 <ankitgupta97481@gmail.com>"
+    }
+  }
+}
