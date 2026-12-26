@@ -1,0 +1,16 @@
+app.py
+  h_6c51e6a9a068f4 1-2
+requirements.txt
+  h_6c51e6a9a068f4 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d727f637fdf1beb8bf2363872a37ce48d14daa2",
+  "prompts": {},
+  "humans": {
+    "h_6c51e6a9a068f4": {
+      "author": "Ankit Gupta <ankit.gupta@elastic.run>"
+    }
+  }
+}
