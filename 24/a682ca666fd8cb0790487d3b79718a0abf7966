@@ -1,0 +1,23 @@
+README.md
+  s_77384a08eec32b::t_a85e48d8cfb99c 10-25
+docs/configuration.md
+  s_77384a08eec32b::t_a85e48d8cfb99c 67
+litellm_config.yaml
+  s_77384a08eec32b::t_1c78d407a73d82 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "24a682ca666fd8cb0790487d3b79718a0abf7966",
+  "prompts": {},
+  "sessions": {
+    "s_77384a08eec32b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d93d4da2-7466-4e12-8355-44b240364d37",
+        "model": "auto-smart"
+      },
+      "human_author": "ankitgupta2001 <ankitgupta97481@gmail.com>"
+    }
+  }
+}
