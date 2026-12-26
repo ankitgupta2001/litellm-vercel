@@ -64,6 +64,6 @@ The user may get an answer from a different model, billed to that provider.
 | Setting | Why |
 | --- | --- |
 | `drop_params: true` | Ignores options a provider doesn't support instead of failing |
-| `num_retries: 1`, `request_timeout: 120` | Helps requests finish within Vercel's 300 second limit |
+| `num_retries: 1`, `request_timeout: 180` | Retries once, and limits how long the gateway waits for a provider. Vercel still stops the whole request at 300 seconds. |
 | `turn_off_message_logging: true` | Keeps prompts and replies out of LiteLLM's logging |
 | `disable_cooldowns: true` | Stops one user's failed request from blocking a model for everyone |
