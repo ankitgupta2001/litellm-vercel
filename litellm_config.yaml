@@ -1,14 +1,14 @@
 model_list:
   # OpenAI
-  - model_name: openai/gpt-4o-mini
+  - model_name: openai/gpt-6-luna
     litellm_params:
-      model: openai/gpt-4o-mini
+      model: openai/gpt-6-luna
       api_key: os.environ/OPENAI_API_KEY
 
   # Anthropic (Claude)
-  - model_name: anthropic/claude-sonnet-4-5
+  - model_name: anthropic/claude-sonnet-5-6
     litellm_params:
-      model: anthropic/claude-sonnet-4-5
+      model: anthropic/claude-sonnet-5-6
       api_key: os.environ/ANTHROPIC_API_KEY
 
   # Google AI Studio (Gemini)
@@ -23,9 +23,9 @@ model_list:
       api_key: os.environ/GEMINI_API_KEY
 
   # DeepSeek
-  - model_name: deepseek/deepseek-chat
+  - model_name: deepseek/deepseek-flash
     litellm_params:
-      model: deepseek/deepseek-chat
+      model: deepseek/deepseek-flash
       api_key: os.environ/DEEPSEEK_API_KEY
 
   # Qwen (Official DashScope OpenAI-compatible endpoint)
@@ -50,13 +50,17 @@ model_list:
 
 litellm_settings:
   drop_params: true
-  num_retries: 2
+  num_retries: 1
   request_timeout: 120
   turn_off_message_logging: true
   fallbacks:
-    - gemini/gemini-3.5-flash-lite: ["cerebras/qwen-3.8-27b", "groq/qwen/qwen3.8-27b", "deepseek/deepseek-chat"]
-    - anthropic/claude-sonnet-4-5: ["openai/gpt-4o-mini", "gemini/gemini-3.5-flash-lite"]
+    - gemini/gemini-3.5-flash-lite: ["cerebras/qwen-3.8-27b", "groq/qwen/qwen3.8-27b", "deepseek/deepseek-flash"]
+    - anthropic/claude-sonnet-5-6: ["openai/gpt-6-luna", "gemini/gemini-3.5-flash-lite"]
 
 general_settings:
   master_key: os.environ/LITELLM_MASTER_KEY
-  disable_spend_logs: true
+
+router_settings:
+  # Each model has one deployment, so a cooldown after one user's failed request
+  # would lock everyone else out of that model.
+  disable_cooldowns: true

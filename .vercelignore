@@ -1,0 +1,6 @@
+# `vercel deploy` does not read .gitignore and would otherwise upload .env
+.env
+.env.*
+.pytest_cache
+tests
+docs

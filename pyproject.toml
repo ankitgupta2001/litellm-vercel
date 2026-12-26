@@ -1,19 +1,33 @@
 [project]
 name = "litellm-vercel"
 version = "0.1.0"
-description = "Add your description here"
+description = "Stateless LiteLLM gateway for a few users, deployed on Vercel"
+readme = "README.md"
 authors = [
     { name = "ankitgupta2001", email = "ankitgupta97481@gmail.com" }
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.13"
 dependencies = [
+    "fastapi",
     "litellm[proxy]>=1.115.1",
     "pyyaml>=6.0.5",
 ]
 
-[project.scripts]
-litellm-vercel = "litellm_vercel:main"
+[dependency-groups]
+dev = ["pytest>=9"]
 
-[build-system]
-requires = ["uv_build>=0.12.2,<0.13.0"]
-build-backend = "uv_build"
+[tool.vercel]
+entrypoint = "app:app"
+
+[tool.uv]
+package = false
+# Keeps the bundle under Vercel's 500 MB limit. LiteLLM only imports these for
+# features this gateway doesn't use (cost exports, other web servers, profiling,
+# audio decoding, Postgres). The marker is never true, so they are not installed.
+override-dependencies = [
+    "polars ; sys_platform == 'never'",
+    "granian ; sys_platform == 'never'",
+    "pyroscope-io ; sys_platform == 'never'",
+    "soundfile ; sys_platform == 'never'",
+    "psycopg-binary ; sys_platform == 'never'",
+]
